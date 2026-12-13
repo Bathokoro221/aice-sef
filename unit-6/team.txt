@@ -1,0 +1,7 @@
+Our team has three developers.
+
+Amara Okafor is a developer. Speciality: Frontend.
+Kwame Mensah is a developer. Speciality: Backend.
+Zainab Adeyemi is a developer. Speciality: Security.
+
+These developers work together as a team.
