@@ -1,10 +1,7 @@
-Nigeria
-Ghana
-Kenya
-South Africa
-Egypt
-USA
-UK
-Canada
-India
-Brazil
+Africa's tech growth is rising rapidly across the continent as more young developers, startups, and digital businesses emerge.
+
+Nigeria: Technology is growing rapidly in Nigeria with a strong startup ecosystem in fintech, e-commerce, and AI.
+Kenya: Technology is growing rapidly in Kenya, known for mobile money innovation and a thriving tech hub in Nairobi.
+South Africa: Technology is growing rapidly in South Africa with growing startups in fintech, health tech, and software development.
+Egypt: Technology is growing rapidly in Egypt with a growing number of startups, developers, and digital services in Cairo.
+Ghana: Technology is growing rapidly in Ghana with rising tech hubs, startups, and digital skills training for young people.
